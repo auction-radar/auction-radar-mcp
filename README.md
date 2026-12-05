@@ -18,6 +18,11 @@ https://auction-radar.com/mcp
 
 ## 연결 방법
 
+### Gemini CLI
+```bash
+gemini extensions install https://github.com/auction-radar/auction-radar-mcp
+```
+
 ### Claude (claude.ai · Claude 데스크톱)
 설정 → 커넥터(Connectors) → **사용자 지정 커넥터 추가** → URL 에 `https://auction-radar.com/mcp` 입력.
 

@@ -1,0 +1,10 @@
+{
+  "name": "auction-radar",
+  "version": "1.0.0",
+  "mcpServers": {
+    "auction-radar": {
+      "type": "http",
+      "url": "https://auction-radar.com/mcp"
+    }
+  }
+}
